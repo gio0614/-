@@ -1,0 +1,4 @@
+# ეს ფაილი Android Studio-მ ავტომატურად უნდა შექმნას.
+# თუ არ შეიქმნა, ხელით შექმენი local.properties და ჩაწერე SDK-ს გზა:
+# sdk.dir=/Users/USERNAME/Library/Android/sdk        (macOS)
+# sdk.dir=C\:\\Users\\USERNAME\\AppData\\Local\\Android\\Sdk   (Windows)
